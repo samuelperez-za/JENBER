@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JENBER · Gestión Pública Inteligente SAS</title>
+  <meta name="description" content="Jenber Gestión Pública Inteligente SAS: consultoría en gestión pública, contratación estatal, SG-SST, gestión documental, eventos, obras, suministros y servicios institucionales.">
+  <meta name="theme-color" content="#0d1733">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="JENBER · Gestión Pública Inteligente SAS">
+  <meta property="og:description" content="Soluciones integrales en gestión pública, contratación estatal, seguridad y salud en el trabajo y servicios institucionales.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "JENBER Gestión Pública Inteligente SAS",
+    "taxID": "902069878-9",
+    "email": "jenbergestionpublicainteligent@gmail.com",
+    "description": "Firma de consultoría especializada en gestión pública, contratación estatal, revisoría fiscal, auditoría, gestión financiera, seguridad y salud en el trabajo y servicios institucionales.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle 52 número 11 - 38, Barrio La Castilla",
+      "addressCountry": "CO"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Sprite de iconos -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="M4.5 12.5l4.6 4.6L19.5 6.8"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13.5 6l6 6-6 6"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 10-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="icon-id" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.2" cy="11" r="2"/><path d="M5 16.2c.5-1.7 1.7-2.5 3.2-2.5s2.7.8 3.2 2.5"/><path d="M14 10.5h4M14 14h4"/></symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M4.8 20a7.2 7.2 0 0114.4 0"/></symbol>
+    <symbol id="icon-bank" viewBox="0 0 24 24"><path d="M2.5 21h19"/><path d="M4 10h16"/><path d="M12 3L3 8h18l-9-5z"/><path d="M6 10v8M10 10v8M14 10v8M18 10v8"/></symbol>
+    <symbol id="icon-briefcase" viewBox="0 0 24 24"><rect x="3" y="7.5" width="18" height="12.5" rx="2"/><path d="M8.5 7.5V6a2 2 0 012-2h3a2 2 0 012 2v1.5"/><path d="M3 12.5h18"/></symbol>
+    <symbol id="icon-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4.5" rx="1"/><path d="M5 8.5V20h14V8.5"/><path d="M9.5 13h5"/></symbol>
+    <symbol id="icon-cap" viewBox="0 0 24 24"><path d="M2.5 9L12 4.5 21.5 9 12 13.5 2.5 9z"/><path d="M6.5 11.2V16c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3v-4.8"/><path d="M21.5 9v5"/></symbol>
+    <symbol id="icon-sparkles" viewBox="0 0 24 24"><path d="M11 3.5l1.7 4.3 4.3 1.7-4.3 1.7L11 15.5 9.3 11.2 5 9.5l4.3-1.7L11 3.5z"/><path d="M18.5 14.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2z"/></symbol>
+    <symbol id="icon-building" viewBox="0 0 24 24"><path d="M4 21V6.5L12 3l8 3.5V21"/><path d="M2.5 21h19"/><path d="M9 21v-4.5h6V21"/><path d="M8 9.5h.01M12 9.5h.01M16 9.5h.01M8 13h.01M16 13h.01"/></symbol>
+    <symbol id="icon-box" viewBox="0 0 24 24"><path d="M12 3l9 5v8l-9 5-9-5V8l9-5z"/><path d="M3.3 8.2L12 13l8.7-4.8"/><path d="M12 13v8"/></symbol>
+    <symbol id="icon-truck" viewBox="0 0 24 24"><path d="M2.5 6.5h11V16h-11z"/><path d="M13.5 10h4l3 3.2V16h-7"/><circle cx="6.5" cy="18.5" r="1.8"/><circle cx="17" cy="18.5" r="1.8"/><path d="M8.4 18.5h6.7"/></symbol>
+    <symbol id="icon-camera" viewBox="0 0 24 24"><path d="M3.5 8.5h3l1.6-2.2h7.8l1.6 2.2h3V20h-17z"/><circle cx="12" cy="14" r="3.4"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v5.7c0 4.6-3.4 7.9-8 9.3-4.6-1.4-8-4.7-8-9.3V6l8-3z"/><path d="M8.6 12l2.4 2.4 4.4-4.6"/></symbol>
+    <symbol id="icon-ladder" viewBox="0 0 24 24"><path d="M7.5 3.5l-3 17M16.5 3.5l3 17M6.2 8h11.6M5.4 13h13.2M4.6 18h14.8"/></symbol>
+    <symbol id="icon-sliders" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+    <symbol id="icon-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="icon-network" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M12 7.2v4.3M12 11.5l-5.4 4.4M12 11.5l5.4 4.4"/></symbol>
+    <symbol id="icon-paw" viewBox="0 0 24 24"><circle cx="7" cy="9" r="1.8"/><circle cx="11" cy="6.5" r="1.8"/><circle cx="15.5" cy="7.5" r="1.8"/><circle cx="18.5" cy="11" r="1.6"/><path d="M12.6 11.5c2.4 0 4.4 1.8 4.4 4 0 2-1.8 3.4-4.4 3.4s-4.4-1.4-4.4-3.4c0-2.2 2-4 4.4-4z"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  </svg>
+
+  <!-- Encabezado -->
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="#inicio" aria-label="JENBER Gestión Pública Inteligente SAS, ir al inicio">
+        <span class="brand__name">JENBER</span>
+        <span class="brand__rule" aria-hidden="true"><i></i></span>
+        <span class="brand__sub">Gestión Pública Inteligente SAS</span>
+      </a>
+
+      <nav class="header__nav" aria-label="Navegación principal">
+        <a class="nav-link" href="#inicio">Inicio</a>
+        <a class="nav-link" href="#nosotros">Nosotros</a>
+        <a class="nav-link" href="#servicios">Servicios</a>
+        <a class="nav-link" href="#sst">SG-SST</a>
+        <a class="nav-link" href="#compromiso">Compromiso social</a>
+        <a class="nav-link" href="#contacto">Contacto</a>
+      </nav>
+
+      <a class="btn btn--primary btn--sm header__cta" href="#contacto">Contactar</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+        <svg class="ico icon-open" aria-hidden="true"><use href="#icon-menu"/></svg>
+        <svg class="ico icon-close" aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú móvil -->
+  <div class="mobile-menu" id="mobile-menu" inert>
+    <div class="container">
+      <nav class="mobile-menu__nav" aria-label="Navegación móvil">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#sst">Seguridad y Salud en el Trabajo</a>
+        <a href="#compromiso">Compromiso social</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn--primary mobile-menu__cta" href="#contacto">Solicitar asesoría</a>
+      <div class="mobile-menu__info">
+        <a href="mailto:jenbergestionpublicainteligent@gmail.com">jenbergestionpublicainteligent<wbr>@gmail.com</a>
+        <span>Barrio La Castilla · Calle 52 número 11 - 38</span>
+        <span>NIT 902069878-9</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="contenido">
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow eyebrow--light" data-reveal>Consultoría integral · Sector público y privado</p>
+          <h1 data-reveal>Gestión pública <span class="accent">inteligente</span>, resultados que transforman.</h1>
+          <p class="hero__lead" data-reveal>Firma de consultoría especializada en gestión pública, contratación estatal, revisoría fiscal, auditoría y gestión financiera. Acompañamos a entidades públicas y organizaciones privadas con soluciones integrales, cumplimiento normativo y excelencia técnica.</p>
+          <div class="hero__actions" data-reveal>
+            <a class="btn btn--primary" href="#contacto">Solicitar asesoría <svg class="ico" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+            <a class="btn btn--ghost" href="#servicios">Explorar servicios</a>
+          </div>
+          <ul class="hero__facts" data-reveal>
+            <li><svg class="ico" aria-hidden="true"><use href="#icon-check"/></svg>NIT 902069878-9</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#icon-check"/></svg>SECOP I · II · SIA OBSERVA</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#icon-check"/></svg>Entidades públicas y privadas</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" data-reveal aria-hidden="true">
+          <div class="hero__glow"></div>
+          <div class="hero__ring"></div>
+          <div class="hero__float hero__float--a">
+            <small>Contratación estatal</small>
+            <strong>SECOP I · II</strong>
+            <span>SIA OBSERVA</span>
+          </div>
+          <div class="hero__float hero__float--b">
+            <small>Cumplimiento</small>
+            <strong>SG-SST</strong>
+            <span>Normatividad vigente</span>
+          </div>
+          <div class="hero__panel">
+            <div class="hero__panel-head">
+              <span class="badge-soft"><i></i> Acompañamiento integral</span>
+              <span class="hero__monogram">J</span>
+            </div>
+            <p class="hero__panel-title">Soluciones que fortalecen la gestión.</p>
+            <ul class="hero__checklist">
+              <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#icon-check"/></svg></span>Gestión pública y contratación estatal</li>
+              <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#icon-check"/></svg></span>Sistema de Gestión de SST (SG-SST)</li>
+              <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#icon-check"/></svg></span>Gestión documental y archivo</li>
+              <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#icon-check"/></svg></span>Logística, obras y suministros</li>
+            </ul>
+            <div class="hero__panel-foot">
+              <span class="chip">Ética</span>
+              <span class="chip">Confidencialidad</span>
+              <span class="chip">Excelencia técnica</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Franja de plataformas -->
+    <section class="strip" aria-label="Plataformas y herramientas">
+      <div class="container strip__inner">
+        <p class="strip__label">Conocimiento y manejo de</p>
+        <ul class="strip__list">
+          <li>SECOP I</li>
+          <li>SECOP II</li>
+          <li>SIA OBSERVA</li>
+          <li>Tienda Virtual del Estado Colombiano</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section class="about section" id="nosotros">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__aside">
+            <p class="eyebrow" data-reveal>Quiénes somos</p>
+            <h2 data-reveal>Expertos en gestión pública, contratación estatal y control institucional.</h2>
+            <p class="about__tagline" data-reveal>Impulsamos una gestión pública eficiente, transparente y orientada a resultados.</p>
+            <div class="about__tags" data-reveal>
+              <span class="tag">Gestión pública</span>
+              <span class="tag">Contratación estatal</span>
+              <span class="tag">Revisoría fiscal</span>
+              <span class="tag">Auditoría</span>
+              <span class="tag">Gestión financiera</span>
+            </div>
+          </div>
+
+          <div class="about__body" data-reveal>
+            <p>Somos una firma de consultoría especializada en gestión pública, contratación estatal, revisoría fiscal, auditoría y gestión financiera, comprometida con el fortalecimiento institucional de entidades públicas y organizaciones privadas.</p>
+            <p>Contamos con un equipo de profesionales altamente calificados y con amplia experiencia en la administración de procesos contractuales, planeación estratégica, control interno, auditoría, cumplimiento normativo y gestión financiera. Nuestro conocimiento de las plataformas SECOP I, SECOP II, SIA OBSERVA y la Tienda Virtual del Estado Colombiano nos permite brindar soluciones integrales que optimizan la gestión administrativa y garantizan el cumplimiento de la normativa vigente.</p>
+            <p>Nuestro enfoque combina experiencia técnica, conocimiento del marco regulatorio y metodologías orientadas a la mejora continua, permitiendo fortalecer los procesos institucionales, reducir riesgos administrativos, financieros y legales, y promover una cultura de transparencia, eficiencia y buen gobierno.</p>
+            <p>Acompañamos a nuestros clientes en la implementación de soluciones estratégicas que generan valor, fortalecen la toma de decisiones y contribuyen al logro de los objetivos institucionales, mediante un servicio caracterizado por el profesionalismo, la ética, la confidencialidad y la excelencia técnica.</p>
+            <p class="about__values">Profesionalismo · Ética · Confidencialidad · Excelencia técnica</p>
+            <a class="link-arrow" href="#servicios">Conoce nuestras líneas de servicio <svg class="ico" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+          </div>
+        </div>
+
+        <div class="about__pillars" data-reveal>
+          <article class="pillar">
+            <span class="pillar__num">01</span>
+            <h3>Fortalecimiento institucional</h3>
+            <p>Optimizamos procesos, planeación y estructura para que las entidades operen con eficiencia.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar__num">02</span>
+            <h3>Cumplimiento normativo</h3>
+            <p>Aseguramos la aplicación del marco regulatorio en cada contrato, proceso y decisión.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar__num">03</span>
+            <h3>Reducción de riesgos</h3>
+            <p>Identificamos y mitigamos riesgos administrativos, financieros y legales antes de que impacten.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar__num">04</span>
+            <h3>Transparencia y buen gobierno</h3>
+            <p>Promovemos prácticas éticas, confidenciales y orientadas a resultados sostenibles.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="services section" id="servicios">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow" data-reveal>Líneas de servicio</p>
+            <h2 data-reveal>Un solo aliado para cada necesidad institucional.</h2>
+            <p class="lead" data-reveal>Desde la organización de un evento hasta la interventoría de una obra, integramos servicios especializados para que su entidad encuentre todo en un mismo lugar.</p>
+          </div>
+          <div class="section-head__aside" data-reveal>
+            <p>¿Necesita una solución a la medida?</p>
+            <a class="link-arrow" href="#contacto">Conversemos <svg class="ico" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+          </div>
+        </div>
+
+        <div class="services__grid">
+          <article class="service" data-reveal>
+            <div class="service__top">
+              <span class="service__icon"><svg class="ico" aria-hidden="true"><use href="#icon-bank"/></svg></span>
+              <span class="service__count">6 servicios</span>
+            </div>
+            <h3 id="h-svc-gestion">Gestión pública y contratación estatal</h3>
+            <p>Acompañamiento estratégico en contratación estatal, revisoría fiscal, auditoría y gestión financiera, con dominio de las plataformas del Estado.</p>
+            <button class="service__toggle" type="button" aria-expanded="false" aria-controls="svc-gestion">
+              <span>Ver servicios incluidos</span>
+              <svg class="ico" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </button>
+            <div class="service__panel" id="svc-gestion">
+              <div>
+                <ul class="check-list">
+                  <li>Asesoría en gestión pública y planeación estratégica</li>
+                  <li>Contratación estatal: SECOP I, SECOP II y SIA OBSERVA</li>
+                  <li>Revisoría fiscal</li>
+                  <li>Auditoría y control interno</li>
+                  <li>Gestión financiera</li>
+                  <li>Cumplimiento normativo y control institucional</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-reveal>
+            <div class="service__top">
+              <span class="service__icon"><svg class="ico" aria-hidden="true"><use href="#icon-briefcase"/></svg></span>
+              <span class="service__count">4 servicios</span>
+            </div>
+            <h3 id="h-svc-profesionales">Servicios profesionales</h3>
+            <p>Respaldo jurídico, contable y administrativo para la toma de decisiones y el cumplimiento normativo.</p>
+            <button class="service__toggle" type="button" aria-expanded="false" aria-controls="svc-profesionales">
+              <span>Ver servicios incluidos</span>
+              <svg class="ico" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </button>
+            <div class="service__panel" id="svc-profesionales">
+              <div>
+                <ul class="check-list">
+                  <li>Asesoría jurídica</li>
+                  <li>Asesoría contable</li>
+                  <li>Asesoría administrativa</li>
+                  <li>Consultoría en formulación y ejecución de proyectos</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-reveal>
+            <div class="service__top">
+              <span class="service__icon"><svg class="ico" aria-hidden="true"><use href="#icon-archive"/></svg></span>
+              <span class="service__count">7 servicios</span>
+            </div>
+            <h3 id="h-svc-documental">Gestión documental y archivo</h3>
+            <p>Organizamos, digitalizamos y estructuramos la información institucional, garantizando trazabilidad y estándares archivísticos.</p>
+            <button class="service__toggle" type="button" aria-expanded="false" aria-controls="svc-documental">
+              <span>Ver servicios incluidos</span>
+              <svg class="ico" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </button>
+            <div class="service__panel" id="svc-documental">
+              <div>
+                <ul class="check-list">
+                  <li>Organización documental</li>
+                  <li>Digitalización de documentos</li>
+                  <li>Elaboración e implementación de Tablas de Retención Documental (TRD)</li>
+                  <li>Elaboración de instrumentos archivísticos</li>
+                  <li>Inventarios documentales</li>
+                  <li>Foliación, clasificación y depuración de archivos</li>
+                  <li>Capacitación y talleres en gestión documental y archivo</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-reveal>
+            <div class="service__top">
+              <span class="service__icon"><svg class="ico" aria-hidden="true"><use href="#icon-cap"/></svg></span>
+              <span class="service__count">2 servicios</span>
+            </div>
+            <h3 id="h-svc-capacitacion">Capacitación</h3>
+            <p>Formamos equipos con programas empresariales, institucionales y talleres diseñados a la medida.</p>
+            <button class="service__toggle" type="button" aria-expanded="false" aria-controls="svc-capacitacion">
+              <span>Ver servicios incluidos</span>
+              <svg class="ico" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </button>
+            <div class="service__panel" id="svc-capacitacion">
+              <div>
+                <ul class="check-list">
+                  <li>Capacitaciones empresariales e institucionales</li>
+                  <li>Talleres culturales, artísticos y administrativos</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-reveal>
+            <div class="service__top">
+              <span class="service__icon"><svg class="ico" aria-hidden="true"><use href="#icon-sparkles"/></svg></span>
+              <span class="service__count">9 servicios</span>
+            </div>
+            <h3 id="h-svc-eventos">Servicios para eventos</h3>
+            <p>Logística, producción, sonido, pantallas LED, mobiliario y talento artístico para eventos memorables.</p>
+            <button class="service__toggle" type="button" aria-expanded="false" aria-controls="svc-eventos">
+              <span>Ver servicios incluidos</span>
+              <svg class="ico" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </button>
+            <div class="service__panel" id="svc-eventos">
+              <div>
+                <ul class="check-list">
+                  <li>Organización y logística de eventos</li>
+                  <li>Suministro de refrigerios</li>
+                  <li>Estaciones de café</li>
+                  <li>Alquiler de sonido</li>
+                  <li>Alquiler de pantallas LED y equipos audiovisuales</li>
+                  <li>Alquiler de mobiliario para eventos</li>
+                  <li>Alquiler de trajes típicos</li>
+                  <li>Presentaciones artísticas y culturales</li>
+                  <li>Servicio de intérpretes en lengua de señas colombiana</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-reveal>
+            <div class="service__top">
+              <span class="service__icon"><svg class="ico" aria-hidden="true"><use href="#icon-building"/></svg></span>
+              <span class="service__count">3 servicios</span>
+            </div>
+            <h3 id="h-svc-obras">Obras e infraestructura</h3>
+            <p>Obra civil, mantenimiento y adecuación de infraestructura, con interventoría para el control y la transparencia.</p>
+            <button class="service__toggle" type="button" aria-expanded="false" aria-controls="svc-obras">
+              <span>Ver servicios incluidos</span>
+              <svg class="ico" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </button>
+            <div class="service__panel" id="svc-obras">
+              <div>
+                <ul class="check-list">
+                  <li>Construcción de obras civiles</li>
+                  <li>Interventoría de obras</li>
+                  <li>Mantenimiento y adecuación de infraestructura</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-reveal>
+            <div class="service__top">
+              <span class="service__icon"><svg class="ico" aria-hidden="true"><use href="#icon-box"/></svg></span>
+              <span class="service__count">3 servicios</span>
+            </div>
+            <h3 id="h-svc-suministros">Suministros</h3>
+            <p>Dotaciones, equipos, papelería y materiales con calidad garantizada y entrega oportuna.</p>
+            <button class="service__toggle" type="button" aria-expanded="false" aria-controls="svc-suministros">
+              <span>Ver servicios incluidos</span>
+              <svg class="ico" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </button>
+            <div class="service__panel" id="svc-suministros">
+              <div>
+                <ul class="check-list">
+                  <li>Suministro de dotaciones para entidades públicas, privadas e institucionales</li>
+                  <li>Suministro de elementos de oficina y papelería</li>
+                  <li>Suministro de equipos y materiales requeridos para proyectos</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-reveal>
+            <div class="service__top">
+              <span class="service__icon"><svg class="ico" aria-hidden="true"><use href="#icon-truck"/></svg></span>
+              <span class="service__count">2 servicios</span>
+            </div>
+            <h3 id="h-svc-transporte">Transporte</h3>
+            <p>Alquiler de vehículos y transporte de personal y logística, con seguridad y puntualidad.</p>
+            <button class="service__toggle" type="button" aria-expanded="false" aria-controls="svc-transporte">
+              <span>Ver servicios incluidos</span>
+              <svg class="ico" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </button>
+            <div class="service__panel" id="svc-transporte">
+              <div>
+                <ul class="check-list">
+                  <li>Alquiler de vehículos</li>
+                  <li>Servicio de transporte de personal y logística</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-reveal>
+            <div class="service__top">
+              <span class="service__icon"><svg class="ico" aria-hidden="true"><use href="#icon-camera"/></svg></span>
+              <span class="service__count">3 servicios</span>
+            </div>
+            <h3 id="h-svc-fotografia">Fotografía y video</h3>
+            <p>Fotografía digital profesional y cobertura audiovisual para eventos sociales y corporativos.</p>
+            <button class="service__toggle" type="button" aria-expanded="false" aria-controls="svc-fotografia">
+              <span>Ver servicios incluidos</span>
+              <svg class="ico" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </button>
+            <div class="service__panel" id="svc-fotografia">
+              <div>
+                <ul class="check-list">
+                  <li>Fotografía digital profesional</li>
+                  <li>Cubrimiento de eventos sociales</li>
+                  <li>Cobertura profesional en video</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="services__cta" data-reveal>
+          <p>¿Su necesidad no está en la lista? Diseñamos soluciones a la medida para su entidad.</p>
+          <a class="btn btn--outline" href="#contacto">Hablemos <svg class="ico" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SG-SST -->
+    <section class="sst section" id="sst">
+      <div class="container">
+        <div class="section-head section-head--light">
+          <p class="eyebrow eyebrow--light" data-reveal>Seguridad y Salud en el Trabajo</p>
+          <h2 data-reveal>Especialistas en SG-SST, trabajo en alturas y espacios confinados.</h2>
+          <p class="lead" data-reveal>Diseñamos, implementamos y auditamos sistemas de gestión que protegen a las personas y aseguran el cumplimiento de la normatividad colombiana vigente.</p>
+        </div>
+
+        <div class="sst__layout">
+          <div class="sst__tabs" role="tablist" aria-label="Especialidades en Seguridad y Salud en el Trabajo" aria-orientation="vertical">
+            <button class="sst__tab" type="button" role="tab" id="tab-sst" aria-selected="true" aria-controls="panel-sst" tabindex="0">
+              <svg class="ico" aria-hidden="true"><use href="#icon-shield"/></svg>
+              <span>Profesional SG-SST<small>23 responsabilidades</small></span>
+            </button>
+            <button class="sst__tab" type="button" role="tab" id="tab-alturas" aria-selected="false" aria-controls="panel-alturas" tabindex="-1">
+              <svg class="ico" aria-hidden="true"><use href="#icon-ladder"/></svg>
+              <span>Trabajo seguro en alturas<small>13 responsabilidades</small></span>
+            </button>
+            <button class="sst__tab" type="button" role="tab" id="tab-admin-confinados" aria-selected="false" aria-controls="panel-admin-confinados" tabindex="-1">
+              <svg class="ico" aria-hidden="true"><use href="#icon-sliders"/></svg>
+              <span>Adm. de espacios confinados<small>14 responsabilidades</small></span>
+            </button>
+            <button class="sst__tab" type="button" role="tab" id="tab-sup-confinados" aria-selected="false" aria-controls="panel-sup-confinados" tabindex="-1">
+              <svg class="ico" aria-hidden="true"><use href="#icon-eye"/></svg>
+              <span>Sup. de espacios confinados<small>16 responsabilidades</small></span>
+            </button>
+            <button class="sst__tab" type="button" role="tab" id="tab-transversal" aria-selected="false" aria-controls="panel-transversal" tabindex="-1">
+              <svg class="ico" aria-hidden="true"><use href="#icon-network"/></svg>
+              <span>Responsabilidades transversales<small>10 compromisos</small></span>
+            </button>
+          </div>
+
+          <div class="sst__panels">
+            <div class="sst__panel" id="panel-sst" role="tabpanel" aria-labelledby="tab-sst">
+              <div class="sst__panel-head">
+                <span class="sst__panel-icon"><svg class="ico" aria-hidden="true"><use href="#icon-shield"/></svg></span>
+                <div>
+                  <h3>Profesional en Seguridad y Salud en el Trabajo (SG-SST)</h3>
+                  <p>Diseñamos, implementamos y sostenemos el Sistema de Gestión de Seguridad y Salud en el Trabajo, con enfoque preventivo y cumplimiento de la normatividad colombiana.</p>
+                </div>
+              </div>
+              <ul class="check-list check-list--2col">
+                <li>Diseñar, implementar, mantener y mejorar el Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST).</li>
+                <li>Identificar peligros, evaluar y valorar riesgos, estableciendo los respectivos controles.</li>
+                <li>Elaborar y actualizar la matriz de identificación de peligros y valoración de riesgos (IPVR).</li>
+                <li>Diseñar e implementar programas de prevención y promoción de la salud.</li>
+                <li>Elaborar, actualizar y divulgar procedimientos seguros de trabajo.</li>
+                <li>Realizar inspecciones planeadas de seguridad en instalaciones, equipos, herramientas y vehículos.</li>
+                <li>Investigar accidentes e incidentes de trabajo conforme a la normatividad vigente.</li>
+                <li>Elaborar informes técnicos y planes de acción derivados de investigaciones e inspecciones.</li>
+                <li>Realizar seguimiento al cumplimiento de las acciones correctivas, preventivas y de mejora.</li>
+                <li>Coordinar y ejecutar capacitaciones, inducciones y reinducciones en SST.</li>
+                <li>Gestionar los indicadores del SG-SST y presentar informes a la alta dirección.</li>
+                <li>Coordinar actividades con la ARL y entidades externas.</li>
+                <li>Realizar seguimiento a recomendaciones médicas y restricciones laborales.</li>
+                <li>Participar en auditorías internas y externas del SG-SST.</li>
+                <li>Coordinar el funcionamiento del COPASST y del Comité de Convivencia Laboral.</li>
+                <li>Elaborar y actualizar el Plan de Emergencias.</li>
+                <li>Coordinar simulacros de evacuación y atención de emergencias.</li>
+                <li>Supervisar el cumplimiento de la normatividad legal aplicable en SST.</li>
+                <li>Gestionar los elementos de protección personal (EPP), verificando su selección, entrega y uso adecuado.</li>
+                <li>Elaborar permisos de trabajo de alto riesgo.</li>
+                <li>Supervisar contratistas en materia de seguridad y salud en el trabajo.</li>
+                <li>Realizar inspecciones locativas y de condiciones de seguridad.</li>
+                <li>Implementar campañas de promoción de estilos de vida saludables.</li>
+              </ul>
+            </div>
+
+            <div class="sst__panel" id="panel-alturas" role="tabpanel" aria-labelledby="tab-alturas" hidden>
+              <div class="sst__panel-head">
+                <span class="sst__panel-icon"><svg class="ico" aria-hidden="true"><use href="#icon-ladder"/></svg></span>
+                <div>
+                  <h3>Entrenador de Trabajo Seguro en Alturas</h3>
+                  <p>Formamos y acompañamos técnicamente al personal que ejecuta trabajos en alturas, bajo estándares de seguridad y normatividad vigente.</p>
+                </div>
+              </div>
+              <ul class="check-list check-list--2col">
+                <li>Planificar, organizar y desarrollar procesos de formación en trabajo seguro en alturas.</li>
+                <li>Capacitar trabajadores de acuerdo con la normatividad vigente.</li>
+                <li>Evaluar conocimientos teóricos y prácticos de los participantes.</li>
+                <li>Diseñar materiales didácticos y guías de entrenamiento.</li>
+                <li>Verificar el estado y la certificación de equipos para trabajo en alturas.</li>
+                <li>Inspeccionar arneses, eslingas, conectores, líneas de vida, anclajes y demás equipos.</li>
+                <li>Supervisar las prácticas de entrenamiento.</li>
+                <li>Promover la cultura de prevención durante los trabajos en alturas.</li>
+                <li>Actualizar los contenidos de capacitación según los cambios normativos.</li>
+                <li>Mantener registros de asistencia, evaluaciones y certificaciones.</li>
+                <li>Verificar el cumplimiento de los procedimientos de trabajo seguro.</li>
+                <li>Participar en la investigación de incidentes y accidentes relacionados con trabajo en alturas.</li>
+                <li>Asesorar a la empresa en la implementación del Programa de Prevención y Protección contra Caídas.</li>
+              </ul>
+            </div>
+
+            <div class="sst__panel" id="panel-admin-confinados" role="tabpanel" aria-labelledby="tab-admin-confinados" hidden>
+              <div class="sst__panel-head">
+                <span class="sst__panel-icon"><svg class="ico" aria-hidden="true"><use href="#icon-sliders"/></svg></span>
+                <div>
+                  <h3>Administrador del Programa de Espacios Confinados</h3>
+                  <p>Administramos el programa de gestión para trabajo en espacios confinados: identificación, permisos, monitoreo atmosférico y planes de rescate.</p>
+                </div>
+              </div>
+              <ul class="check-list check-list--2col">
+                <li>Diseñar, implementar y administrar el Programa de Gestión para Trabajo en Espacios Confinados.</li>
+                <li>Identificar y clasificar los espacios confinados de la organización.</li>
+                <li>Elaborar y actualizar el inventario de espacios confinados.</li>
+                <li>Establecer procedimientos seguros de ingreso.</li>
+                <li>Verificar el cumplimiento de la normatividad vigente.</li>
+                <li>Coordinar la emisión de permisos de ingreso.</li>
+                <li>Garantizar la disponibilidad de equipos de monitoreo atmosférico.</li>
+                <li>Coordinar el mantenimiento y calibración de detectores de gases.</li>
+                <li>Definir los controles administrativos y de ingeniería.</li>
+                <li>Coordinar los planes de rescate para espacios confinados.</li>
+                <li>Gestionar la capacitación y entrenamiento del personal autorizado.</li>
+                <li>Verificar la disponibilidad de equipos de rescate.</li>
+                <li>Coordinar simulacros de rescate en espacios confinados.</li>
+                <li>Mantener actualizada la documentación técnica del programa.</li>
+              </ul>
+            </div>
+
+            <div class="sst__panel" id="panel-sup-confinados" role="tabpanel" aria-labelledby="tab-sup-confinados" hidden>
+              <div class="sst__panel-head">
+                <span class="sst__panel-icon"><svg class="ico" aria-hidden="true"><use href="#icon-eye"/></svg></span>
+                <div>
+                  <h3>Supervisor para Trabajo en Espacios Confinados</h3>
+                  <p>Supervisamos en sitio las operaciones en espacios confinados, verificando condiciones, permisos y protocolos antes y durante el ingreso.</p>
+                </div>
+              </div>
+              <ul class="check-list check-list--2col">
+                <li>Verificar las condiciones de seguridad antes del ingreso.</li>
+                <li>Confirmar la ejecución del análisis de riesgos previo a la actividad.</li>
+                <li>Revisar y autorizar el permiso de trabajo.</li>
+                <li>Verificar el aislamiento de energías peligrosas (LOTO).</li>
+                <li>Supervisar el monitoreo continuo de la atmósfera.</li>
+                <li>Verificar el uso correcto de los elementos de protección personal.</li>
+                <li>Confirmar la disponibilidad de equipos de comunicación y rescate.</li>
+                <li>Controlar el ingreso y salida del personal autorizado.</li>
+                <li>Suspender las actividades cuando se identifiquen condiciones inseguras.</li>
+                <li>Mantener comunicación permanente con el vigía y los trabajadores.</li>
+                <li>Verificar el cumplimiento de los procedimientos establecidos.</li>
+                <li>Documentar novedades y hallazgos durante la supervisión.</li>
+                <li>Reportar incidentes, actos y condiciones inseguras.</li>
+                <li>Participar en simulacros y atención de emergencias.</li>
+                <li>Realizar inspecciones periódicas a los equipos utilizados.</li>
+                <li>Garantizar el cierre adecuado de los permisos de trabajo al finalizar las actividades.</li>
+              </ul>
+            </div>
+
+            <div class="sst__panel" id="panel-transversal" role="tabpanel" aria-labelledby="tab-transversal" hidden>
+              <div class="sst__panel-head">
+                <span class="sst__panel-icon"><svg class="ico" aria-hidden="true"><use href="#icon-network"/></svg></span>
+                <div>
+                  <h3>Otras responsabilidades transversales</h3>
+                  <p>Responsabilidades que acompañan todas nuestras líneas de trabajo en seguridad y salud en el trabajo.</p>
+                </div>
+              </div>
+              <ul class="check-list check-list--2col">
+                <li>Asesorar a la dirección en el cumplimiento de la legislación en SST.</li>
+                <li>Promover la cultura del autocuidado y la prevención.</li>
+                <li>Elaborar informes técnicos y gerenciales.</li>
+                <li>Gestionar evidencias documentales para auditorías.</li>
+                <li>Coordinar actividades con contratistas y proveedores.</li>
+                <li>Realizar seguimiento a los planes de mejoramiento.</li>
+                <li>Apoyar procesos de certificación y cumplimiento de estándares legales.</li>
+                <li>Participar en reuniones técnicas y comités relacionados con la seguridad y salud en el trabajo.</li>
+                <li>Liderar campañas de prevención de accidentes y enfermedades laborales.</li>
+                <li>Fomentar el mejoramiento continuo del desempeño en seguridad y salud en el trabajo.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compromiso social -->
+    <section class="social section" id="compromiso">
+      <div class="container social__grid">
+        <div class="social__text">
+          <p class="eyebrow" data-reveal>Compromiso social</p>
+          <h2 data-reveal>Cada aporte, por pequeño que sea, puede transformar vidas.</h2>
+          <p data-reveal>En JENBER creemos que el bienestar animal es una responsabilidad compartida. Por eso destinamos parte de nuestros recursos a apoyar fundaciones, hogares de paso y organizaciones sin ánimo de lucro dedicadas al rescate, protección y cuidado de animales en condición de abandono o vulnerabilidad.</p>
+          <p data-reveal>Nuestra representante legal ha apoyado durante años a animalistas y fundaciones, dentro y fuera del departamento. Esa vocación de servicio hoy se fortalece a través de JENBER como persona jurídica: buscamos establecer alianzas con empresas, entidades públicas y privadas y organizaciones comprometidas con la responsabilidad social, para unir esfuerzos y generar un mayor impacto.</p>
+          <p data-reveal>Trabajamos con responsabilidad, solidaridad y amor para contribuir a una sociedad más consciente.</p>
+        </div>
+
+        <div class="social__card" data-reveal>
+          <svg class="social__watermark" aria-hidden="true"><use href="#icon-paw"/></svg>
+          <span class="social__card-icon"><svg class="ico" aria-hidden="true"><use href="#icon-paw"/></svg></span>
+          <h3>Nuestro compromiso en acción</h3>
+          <ul class="social__actions">
+            <li>
+              <span>01</span>
+              <div>
+                <h4>Bienestar animal</h4>
+                <p>Alimentos, medicamentos e insumos para todo tipo de animales.</p>
+              </div>
+            </li>
+            <li>
+              <span>02</span>
+              <div>
+                <h4>Campañas de responsabilidad social</h4>
+                <p>Iniciativas enfocadas en la protección y el respeto por los animales.</p>
+              </div>
+            </li>
+            <li>
+              <span>03</span>
+              <div>
+                <h4>Alianzas y convenios</h4>
+                <p>Convenios con fundaciones y empresas para beneficiar animales en condición de abandono.</p>
+              </div>
+            </li>
+          </ul>
+          <div class="social__foot">
+            <p>Destinamos un porcentaje de nuestros esfuerzos y recursos a fundaciones, hogares de paso y organizaciones sin ánimo de lucro.</p>
+            <a class="link-arrow" href="#contacto">Quiero ser aliado <svg class="ico" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact section" id="contacto">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal>Contacto</p>
+          <h2 data-reveal>Hablemos de su próximo proyecto.</h2>
+          <p class="lead" data-reveal>Cuéntenos qué necesita su entidad y le responderemos con una propuesta a la medida, con el profesionalismo, la ética y la confidencialidad que nos caracterizan.</p>
+        </div>
+
+        <div class="contact__grid">
+          <aside class="contact__info" data-reveal>
+            <h3>Información de contacto</h3>
+            <ul class="contact__list">
+              <li>
+                <span class="contact__ico"><svg class="ico" aria-hidden="true"><use href="#icon-mail"/></svg></span>
+                <div>
+                  <span class="contact__label">Correo electrónico</span>
+                  <p class="contact__value"><a href="mailto:jenbergestionpublicainteligent@gmail.com">jenbergestionpublicainteligent<wbr>@gmail.com</a></p>
+                </div>
+              </li>
+              <li>
+                <span class="contact__ico"><svg class="ico" aria-hidden="true"><use href="#icon-pin"/></svg></span>
+                <div>
+                  <span class="contact__label">Dirección</span>
+                  <p class="contact__value">Barrio La Castilla<br>Calle 52 número 11 - 38</p>
+                </div>
+              </li>
+              <li>
+                <span class="contact__ico"><svg class="ico" aria-hidden="true"><use href="#icon-id"/></svg></span>
+                <div>
+                  <span class="contact__label">NIT</span>
+                  <p class="contact__value">902069878-9</p>
+                </div>
+              </li>
+              <li>
+                <span class="contact__ico"><svg class="ico" aria-hidden="true"><use href="#icon-user"/></svg></span>
+                <div>
+                  <span class="contact__label">Representante legal</span>
+                  <p class="contact__value">Yenifer Osorio Gutiérrez<br><small>C.C. 1.096.034.847</small></p>
+                </div>
+              </li>
+            </ul>
+            <div class="contact__quote">
+              <p>La transparencia y la excelencia técnica guían cada proyecto que acompañamos.</p>
+            </div>
+            <p class="contact__note">Atendemos entidades públicas, privadas e institucionales.<br>JENBER Gestión Pública Inteligente SAS</p>
+          </aside>
+
+          <form class="contact__form" id="contact-form" novalidate data-reveal>
+            <div class="form-row">
+              <div class="field">
+                <label for="nombre">Nombre completo *</label>
+                <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Su nombre" required>
+              </div>
+              <div class="field">
+                <label for="entidad">Entidad u organización</label>
+                <input type="text" id="entidad" name="entidad" autocomplete="organization" placeholder="Nombre de la entidad">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="correo">Correo electrónico *</label>
+                <input type="email" id="correo" name="correo" autocomplete="email" placeholder="correo@entidad.gov.co" required>
+              </div>
+              <div class="field">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="Número de contacto">
+              </div>
+            </div>
+            <div class="field">
+              <label for="servicio">Servicio de interés *</label>
+              <select id="servicio" name="servicio" required>
+                <option value="" selected disabled>Seleccione una línea de servicio</option>
+                <option>Gestión pública y contratación estatal</option>
+                <option>Servicios profesionales</option>
+                <option>Gestión documental y archivo</option>
+                <option>Capacitación</option>
+                <option>Servicios para eventos</option>
+                <option>Obras e infraestructura</option>
+                <option>Suministros</option>
+                <option>Transporte</option>
+                <option>Fotografía y video</option>
+                <option>Seguridad y Salud en el Trabajo (SG-SST)</option>
+                <option>Trabajo seguro en alturas</option>
+                <option>Espacios confinados</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensaje">Mensaje *</label>
+              <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntenos brevemente qué necesita su entidad" required></textarea>
+            </div>
+            <button class="btn btn--primary btn--block" type="submit">Enviar solicitud <svg class="ico" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+            <p class="form-note">Al enviar, se abrirá su cliente de correo con la información lista para remitir a <a href="mailto:jenbergestionpublicainteligent@gmail.com">jenbergestionpublicainteligent<wbr>@gmail.com</a>.</p>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="#inicio" aria-label="JENBER Gestión Pública Inteligente SAS, ir al inicio">
+          <span class="brand__name">JENBER</span>
+          <span class="brand__rule" aria-hidden="true"><i></i></span>
+          <span class="brand__sub">Gestión Pública Inteligente SAS</span>
+        </a>
+        <p class="footer__desc">Consultoría especializada en gestión pública, contratación estatal, SG-SST y servicios institucionales integrales.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Navegación del pie de página">
+        <h4>Navegación</h4>
+        <div class="footer__links">
+          <a href="#inicio">Inicio</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#sst">SG-SST</a>
+          <a href="#compromiso">Compromiso social</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </nav>
+
+      <nav class="footer__col" aria-label="Líneas de servicio">
+        <h4>Servicios</h4>
+        <div class="footer__links">
+          <a href="#servicios">Gestión pública</a>
+          <a href="#servicios">Gestión documental</a>
+          <a href="#servicios">Servicios para eventos</a>
+          <a href="#servicios">Obras e infraestructura</a>
+          <a href="#sst">Seguridad y Salud en el Trabajo</a>
+          <a href="#servicios">Fotografía y video</a>
+        </div>
+      </nav>
+
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <div class="footer__contact">
+          <a href="mailto:jenbergestionpublicainteligent@gmail.com">jenbergestionpublicainteligent<wbr>@gmail.com</a>
+          <span>Barrio La Castilla<br>Calle 52 número 11 - 38</span>
+          <span>NIT 902069878-9</span>
+          <span>Yenifer Osorio Gutiérrez<br>Representante legal</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span data-year>2026</span> JENBER Gestión Pública Inteligente SAS. Todos los derechos reservados.</p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <noscript>
+    <style>
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+      .service__toggle { display: none; }
+      .sst__tabs { display: none; }
+      .sst__layout { grid-template-columns: 1fr; }
+      .sst__panel[hidden] { display: block !important; margin-top: 16px; }
+    </style>
+  </noscript>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
