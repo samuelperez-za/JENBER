@@ -24,6 +24,17 @@ El build queda en `dist/`. Para publicar en Netlify, Vercel o cualquier hosting 
 - **Build command:** `npm run build`
 - **Output directory:** `dist`
 
+## Despliegue en Cloudflare
+
+El repositorio está conectado a Cloudflare para publicar el sitio como estático:
+
+- **Rama de producción:** `main`
+- **Build command:** `npm run build`
+- **Output directory:** `dist`
+- **Node:** `22` (variable de entorno `NODE_VERSION` si la compilación falla por versión)
+
+Cada push a `main` dispara una nueva compilación. La carpeta `dist/` no se versiona: Cloudflare la genera durante el build.
+
 ## Estructura
 
 ```
